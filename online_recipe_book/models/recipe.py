@@ -3,12 +3,12 @@ from typing import Optional
 
 class RecipeBase(BaseModel):
     name: str
-    descriptions: Optional[str] = None
+    description: Optional[str] = None
     ingredients: str
     instructions: str
     cuisine: str
     difficulty: str
-    category_id: Optional[str] = None
+    category_id: Optional[int] = None
 
 class RecipeCreate(RecipeBase):
     pass
